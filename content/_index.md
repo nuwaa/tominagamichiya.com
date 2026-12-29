@@ -5,7 +5,6 @@ description: "糸電話から人工衛星まで。伝わる仕組みと生成AI�
 
 <div class="hero">
 <div class="hero-copy">
-<p class="eyebrow">技術と社会をつなぐテクノロジスト</p>
 <h1>富永道也</h1>
 
 <p class="hero-catch">糸電話から人工衛星まで。伝わる仕組みと生成AIを実機で試し、普通の人の言葉に直すテクノロジスト。</p>
