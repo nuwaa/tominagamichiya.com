@@ -85,7 +85,7 @@ class SocialTests(unittest.TestCase):
 
     def test_home_and_profile(self):
         home = self.page('')
-        self.assertIn('技術の「難しい」を、社会の言葉へ。', home.one('description'))
+        self.assertIn('糸電話から人工衛星まで。伝わる仕組みと生成AIを実機で試し、普通の人の言葉に直すテクノロジスト。', home.one('description'))
         self.assertEqual(home.one('description'), home.one('og:description'))
         self.assertEqual(home.one('og:type'), 'website')
         self.assertIn('富永道也', home.one('og:title'))
@@ -110,7 +110,7 @@ class SocialTests(unittest.TestCase):
         self.assertEqual(m.one('og:image'), BASE + '/media/og-wa.jpg')
         self.assertEqual(m.one('og:image:width'), '1200')
         self.assertEqual(m.one('og:image:height'), '630')
-        self.assertEqual(m.one('og:image:alt'), '富永道也｜技術と社会をつなぐテクノロジスト。技術の『難しい』を、社会の言葉へ。')
+        self.assertEqual(m.one('og:image:alt'), '富永道也｜糸電話から人工衛星まで。伝わる仕組みと生成AIを実機で試し、普通の人の言葉に直すテクノロジスト。')
         self.assertEqual(m.one('twitter:card'), 'summary_large_image')
         self.assertEqual(m.one('og:type'), 'article')
 
